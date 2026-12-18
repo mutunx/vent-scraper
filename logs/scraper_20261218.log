@@ -1,0 +1,94 @@
+2026-12-18 16:02:19,414 - __main__ - INFO - 运行所有爬虫
+2026-12-18 16:02:19,414 - scrapers.jandan_scraper - INFO - JandanScraper初始化完成
+2026-12-18 16:02:19,414 - scrapers.base_scraper - INFO - 开始爬取 煎蛋网
+2026-12-18 16:02:19,414 - scrapers.jandan_scraper - INFO - 开始爬取煎蛋热评
+2026-12-18 16:02:22,416 - utils.http_utils - ERROR - 请求失败: https://jandan.net/top-comments, 错误: 404 Client Error: Not Found for url: https://jandan.net/top-comments
+2026-12-18 16:02:22,416 - scrapers.jandan_scraper - ERROR - 获取页面失败: 404 Client Error: Not Found for url: https://jandan.net/top-comments
+2026-12-18 16:02:22,416 - scrapers.base_scraper - ERROR - 爬取 煎蛋网 失败
+2026-12-18 16:02:22,416 - scrapers.reddit_scraper - INFO - RedditScraper初始化完成
+2026-12-18 16:02:22,418 - scrapers.base_scraper - INFO - 开始爬取 Reddit
+2026-12-18 16:02:22,418 - scrapers.reddit_scraper - INFO - 开始爬取Reddit r/confessions每周热门帖子
+2026-12-18 16:02:24,562 - utils.http_utils - ERROR - 请求失败: https://www.reddit.com/r/confessions/top/.json?t=week&limit=10, 错误: 403 Client Error: Blocked for url: https://www.reddit.com/r/confessions/top/.json?t=week&limit=10
+2026-12-18 16:02:24,563 - scrapers.reddit_scraper - ERROR - 获取API数据失败: 403 Client Error: Blocked for url: https://www.reddit.com/r/confessions/top/.json?t=week&limit=10
+2026-12-18 16:02:24,563 - scrapers.base_scraper - ERROR - 爬取 Reddit 失败
+2026-12-18 16:02:24,563 - scrapers.hackernews_scraper - INFO - HackerNewsScraper初始化完成
+2026-12-18 16:02:24,563 - scrapers.base_scraper - INFO - 开始爬取 Hacker News
+2026-12-18 16:02:24,563 - scrapers.hackernews_scraper - INFO - 开始爬取Hacker News Ask HN帖子
+2026-12-18 16:02:24,563 - scrapers.hackernews_scraper - INFO - 获取Ask HN页面: https://news.ycombinator.com/ask
+2026-12-18 16:02:26,577 - scrapers.hackernews_scraper - INFO - 找到 30 个帖子行
+2026-12-18 16:02:26,580 - scrapers.hackernews_scraper - INFO - 成功解析故事: Ask HN: Should HN have its own..., 作者=匿名用户, 点赞=162, 评论=0
+2026-12-18 16:02:26,581 - scrapers.hackernews_scraper - INFO - 成功解析故事: Ask HN: Google disabled my com..., 作者=匿名用户, 点赞=745, 评论=0
+2026-12-18 16:02:26,581 - scrapers.hackernews_scraper - INFO - 成功解析故事: Ask HN: How is everyone safegu..., 作者=匿名用户, 点赞=3, 评论=0
+2026-12-18 16:02:26,581 - scrapers.hackernews_scraper - INFO - 成功解析故事: Ask HN: How should I securely ..., 作者=匿名用户, 点赞=46, 评论=0
+2026-12-18 16:02:26,582 - scrapers.hackernews_scraper - INFO - 成功解析故事: Ask HN: Do you notice any chan..., 作者=匿名用户, 点赞=60, 评论=0
+2026-12-18 16:02:26,582 - scrapers.hackernews_scraper - INFO - 成功解析故事: Ask HN: What diagrams are good..., 作者=匿名用户, 点赞=10, 评论=0
+2026-12-18 16:02:26,583 - scrapers.hackernews_scraper - INFO - 成功解析故事: Ask HN: Anyone nervous we'll s..., 作者=匿名用户, 点赞=212, 评论=0
+2026-12-18 16:02:26,583 - scrapers.hackernews_scraper - INFO - 成功解析故事: Ask HN: Are you using your co-..., 作者=匿名用户, 点赞=427, 评论=0
+2026-12-18 16:02:26,583 - scrapers.hackernews_scraper - INFO - 成功解析故事: Ask HN: A 3D demo with a Chris..., 作者=匿名用户, 点赞=2, 评论=0
+2026-12-18 16:02:26,584 - scrapers.hackernews_scraper - INFO - 成功解析故事: Ask HN: How do I stop getting ..., 作者=匿名用户, 点赞=677, 评论=0
+2026-12-18 16:02:26,584 - scrapers.hackernews_scraper - INFO - 成功解析故事: Ask HN: The Google lockout hor..., 作者=匿名用户, 点赞=8, 评论=0
+2026-12-18 16:02:26,584 - scrapers.hackernews_scraper - INFO - 成功解析故事: Ask HN: Is Hacker News getting..., 作者=匿名用户, 点赞=287, 评论=0
+2026-12-18 16:02:26,585 - scrapers.hackernews_scraper - INFO - 成功解析故事: Ask HN: What should one do to ..., 作者=匿名用户, 点赞=13, 评论=0
+2026-12-18 16:02:26,585 - scrapers.hackernews_scraper - INFO - 成功解析故事: Ask HN: Prepping?..., 作者=匿名用户, 点赞=4, 评论=0
+2026-12-18 16:02:26,585 - scrapers.hackernews_scraper - INFO - 成功解析故事: Ask HN: Is the mood tense?..., 作者=匿名用户, 点赞=112, 评论=0
+2026-12-18 16:02:26,585 - scrapers.hackernews_scraper - INFO - 成功解析 15 个Ask HN故事
+2026-12-18 16:02:26,585 - scrapers.hackernews_scraper - INFO - 开始转换 15 个故事到统一格式
+2026-12-18 16:02:26,585 - scrapers.hackernews_scraper - INFO - 转换第 1/15 个故事: Ask HN: Should HN have its own...
+2026-12-18 16:02:28,794 - scrapers.hackernews_scraper - INFO - 找到 84 条评论
+2026-12-18 16:02:28,913 - scrapers.hackernews_scraper - INFO - 故事 Ask HN: Should HN have its own... 转换完成，包含 84 条评论
+2026-12-18 16:02:28,913 - scrapers.hackernews_scraper - INFO - 转换第 2/15 个故事: Ask HN: Google disabled my com...
+2026-12-18 16:02:30,849 - scrapers.hackernews_scraper - INFO - 找到 306 条评论
+2026-12-18 16:02:32,235 - scrapers.hackernews_scraper - INFO - 故事 Ask HN: Google disabled my com... 转换完成，包含 100 条评论
+2026-12-18 16:02:32,235 - scrapers.hackernews_scraper - INFO - 转换第 3/15 个故事: Ask HN: How is everyone safegu...
+2026-12-18 16:02:33,788 - scrapers.hackernews_scraper - INFO - 找到 2 条评论
+2026-12-18 16:02:33,789 - scrapers.hackernews_scraper - INFO - 故事 Ask HN: How is everyone safegu... 转换完成，包含 2 条评论
+2026-12-18 16:02:33,789 - scrapers.hackernews_scraper - INFO - 转换第 4/15 个故事: Ask HN: How should I securely ...
+2026-12-18 16:02:35,646 - scrapers.hackernews_scraper - INFO - 找到 129 条评论
+2026-12-18 16:02:35,891 - scrapers.hackernews_scraper - INFO - 故事 Ask HN: How should I securely ... 转换完成，包含 100 条评论
+2026-12-18 16:02:35,892 - scrapers.hackernews_scraper - INFO - 转换第 5/15 个故事: Ask HN: Do you notice any chan...
+2026-12-18 16:02:39,056 - scrapers.hackernews_scraper - INFO - 找到 105 条评论
+2026-12-18 16:02:39,225 - scrapers.hackernews_scraper - INFO - 故事 Ask HN: Do you notice any chan... 转换完成，包含 100 条评论
+2026-12-18 16:02:39,225 - scrapers.hackernews_scraper - INFO - 转换第 6/15 个故事: Ask HN: What diagrams are good...
+2026-12-18 16:02:41,433 - scrapers.hackernews_scraper - INFO - 找到 4 条评论
+2026-12-18 16:02:41,435 - scrapers.hackernews_scraper - INFO - 故事 Ask HN: What diagrams are good... 转换完成，包含 4 条评论
+2026-12-18 16:02:41,435 - scrapers.hackernews_scraper - INFO - 转换第 7/15 个故事: Ask HN: Anyone nervous we'll s...
+2026-12-18 16:02:42,778 - utils.http_utils - ERROR - 请求失败: https://news.ycombinator.com/item?id=50933620, 错误: 429 Client Error: Too Many Requests for url: https://news.ycombinator.com/item?id=50933620
+2026-12-18 16:02:42,778 - scrapers.hackernews_scraper - ERROR - 获取故事详情失败: 50933620
+2026-12-18 16:02:44,210 - utils.http_utils - ERROR - 请求失败: https://news.ycombinator.com/item?id=50933620, 错误: 429 Client Error: Too Many Requests for url: https://news.ycombinator.com/item?id=50933620
+2026-12-18 16:02:44,210 - scrapers.hackernews_scraper - ERROR - 获取故事详情失败: 50933620
+2026-12-18 16:02:44,210 - scrapers.hackernews_scraper - INFO - 故事 Ask HN: Anyone nervous we'll s... 转换完成，包含 0 条评论
+2026-12-18 16:02:44,210 - scrapers.hackernews_scraper - INFO - 转换第 8/15 个故事: Ask HN: Are you using your co-...
+2026-12-18 16:02:46,935 - scrapers.hackernews_scraper - INFO - 找到 342 条评论
+2026-12-18 16:02:48,818 - scrapers.hackernews_scraper - INFO - 故事 Ask HN: Are you using your co-... 转换完成，包含 100 条评论
+2026-12-18 16:02:48,818 - scrapers.hackernews_scraper - INFO - 转换第 9/15 个故事: Ask HN: A 3D demo with a Chris...
+2026-12-18 16:02:51,856 - scrapers.hackernews_scraper - INFO - 找到 0 条评论
+2026-12-18 16:02:51,856 - scrapers.hackernews_scraper - INFO - 故事 Ask HN: A 3D demo with a Chris... 转换完成，包含 0 条评论
+2026-12-18 16:02:51,856 - scrapers.hackernews_scraper - INFO - 转换第 10/15 个故事: Ask HN: How do I stop getting ...
+2026-12-18 16:02:55,897 - scrapers.hackernews_scraper - INFO - 找到 468 条评论
+2026-12-18 16:02:59,614 - scrapers.hackernews_scraper - INFO - 故事 Ask HN: How do I stop getting ... 转换完成，包含 100 条评论
+2026-12-18 16:02:59,614 - scrapers.hackernews_scraper - INFO - 转换第 11/15 个故事: Ask HN: The Google lockout hor...
+2026-12-18 16:03:02,406 - scrapers.hackernews_scraper - INFO - 找到 10 条评论
+2026-12-18 16:03:02,411 - scrapers.hackernews_scraper - INFO - 故事 Ask HN: The Google lockout hor... 转换完成，包含 10 条评论
+2026-12-18 16:03:02,411 - scrapers.hackernews_scraper - INFO - 转换第 12/15 个故事: Ask HN: Is Hacker News getting...
+2026-12-18 16:03:05,627 - scrapers.hackernews_scraper - INFO - 找到 153 条评论
+2026-12-18 16:03:05,982 - scrapers.hackernews_scraper - INFO - 故事 Ask HN: Is Hacker News getting... 转换完成，包含 100 条评论
+2026-12-18 16:03:05,982 - scrapers.hackernews_scraper - INFO - 转换第 13/15 个故事: Ask HN: What should one do to ...
+2026-12-18 16:03:08,397 - scrapers.hackernews_scraper - INFO - 找到 23 条评论
+2026-12-18 16:03:08,412 - scrapers.hackernews_scraper - INFO - 故事 Ask HN: What should one do to ... 转换完成，包含 23 条评论
+2026-12-18 16:03:08,412 - scrapers.hackernews_scraper - INFO - 转换第 14/15 个故事: Ask HN: Prepping?...
+2026-12-18 16:03:10,314 - scrapers.hackernews_scraper - INFO - 找到 6 条评论
+2026-12-18 16:03:10,317 - scrapers.hackernews_scraper - INFO - 故事 Ask HN: Prepping?... 转换完成，包含 6 条评论
+2026-12-18 16:03:10,317 - scrapers.hackernews_scraper - INFO - 转换第 15/15 个故事: Ask HN: Is the mood tense?...
+2026-12-18 16:03:12,717 - scrapers.hackernews_scraper - INFO - 找到 130 条评论
+2026-12-18 16:03:12,978 - scrapers.hackernews_scraper - INFO - 故事 Ask HN: Is the mood tense?... 转换完成，包含 100 条评论
+2026-12-18 16:03:12,979 - scrapers.hackernews_scraper - INFO - 共转换 15 个故事为统一格式
+2026-12-18 16:03:12,979 - scrapers.hackernews_scraper - INFO - 爬取完成，共获取 15 个Ask HN故事
+2026-12-18 16:03:13,550 - utils.storage_utils - INFO - 已更新源索引: hackernews
+2026-12-18 16:03:13,551 - utils.storage_utils - INFO - 数据已保存到 data/hackernews/week_2026-12-14.json
+2026-12-18 16:03:13,554 - scrapers.base_scraper - INFO - 数据已保存到 data/hackernews/week_2026-12-14.json
+2026-12-18 16:03:13,554 - scrapers.base_scraper - INFO - 成功爬取 Hacker News 的数据
+2026-12-18 16:03:13,555 - __main__ - INFO - 完成: 1/3 个爬虫成功运行
+2026-12-18 16:03:13,724 - __main__ - INFO - 归档所有源的旧数据
+2026-12-18 16:03:13,724 - __main__ - INFO - 源 jandan 归档 无需归档
+2026-12-18 16:03:13,725 - __main__ - INFO - 源 reddit 归档 无需归档
+2026-12-18 16:03:13,725 - __main__ - INFO - 源 hackernews 归档 无需归档
